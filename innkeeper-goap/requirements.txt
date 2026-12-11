@@ -1,0 +1,4 @@
+# The core (main.py, goap/, tests/) uses only the Python standard library.
+# Optional:
+rich>=13      # python main.py demo (animated ASCII view)
+pillow>=10    # tools/make_gifs.py (re-render the GIFs in media/)
